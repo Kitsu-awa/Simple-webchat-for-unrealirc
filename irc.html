@@ -116,6 +116,7 @@ document.getElementById("input").addEventListener("keyup", function(event) {
 	   var pre = document.createElement("p");
 	   pre.style.wordWrap = "break-word";
 	   pre.innerHTML = message;
+	   if(message.replaceAll(":"," ").includes(nickname+" ")){document.getElementById("highlight").play()}
 	   output.appendChild(pre);
            // hope this works in all browsers:
 	   output.scrollTop = output.scrollHeight;
@@ -144,6 +145,7 @@ text-align: left;"></div>
     <center id="controls">
 	<input type="text" name="input" id="input" size="30" width="95%" value="hello everyone">
         <input type="submit" name="submit" width="5%" id="submit" value="Send message to channel" onclick="send();"></center>
+<audio src="ding.wav" hidden="hidden" id="highlight">
 
 
 <p>Welcome to the webchat,few things on here</p>
